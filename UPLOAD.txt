@@ -1,0 +1,29 @@
+CONTOUR MULTI-PAGE WIKI
+
+Contour-Wiki.zip contains nested Markdown folders. Extract it into a documentation
+repository and begin at Home.md. Relative links include .md for normal file/repo
+browsing. Each category has index.md; use those indexes as the nested navigation.
+
+Contour-GitHub-Wiki.zip contains the same manual with unique flattened page names
+and GitHub-Wiki-style links. It is a separate export, not a second manual to edit.
+Create the first page in your GitHub Wiki, clone the .wiki.git URL shown there,
+copy this export's Markdown pages into that clone, inspect/merge existing files,
+then commit and push. _Sidebar.md supplies category navigation. Do not overwrite
+an existing wiki without reviewing its content. This tool does not upload/publish.
+
+GitHub filenames determine page titles; the export uses category prefixes so
+identically named concepts in different categories cannot collide. Nested source
+folders remain in the main archive. Preview the hosted links/layout after upload.
+
+Official help:
+https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
+https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki
+
+AUTHORING
+Curated content/build logic: docs/wiki-tools/build_wiki.py and catalogue.py.
+The original short draft is retained as overview-source.md for the guide chapters.
+Existing feature docs and scene chapters supply the detailed reference material.
+Regenerate with Python 3.10+ from any directory: python docs/wiki-tools/build_wiki.py
+Reconcile edits made directly in the generated Markdown before regenerating.
+The build validates links, source inventories and both ZIP manifests; it does not
+test application behaviour. No network access or third-party Python library needed.
