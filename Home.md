@@ -31,8 +31,6 @@ Contour is a controller-first music and visual tracker with horizontal time. Thi
 
 The wiki reflects the current repository, not a verified installed binary. Parameter registries, navigation and selected execution paths were checked; the writing pass did not audition every patch or run every gesture on hardware. Suggested exercises are labelled accordingly. Existing source documentation was adapted, with known stale claims corrected. Individual pages list their sources and remaining screenshot/listening work.
 
-The structure follows the orientation → controls → screens → instruments → references progression reviewed in the [official M8 manual](https://cdn.shopify.com/s/files/1/0455/0485/6229/files/m8_operation_manual_v20260421.pdf?v=1776791699). All operating instructions here concern Contour; M8 features and button labels are not imported.
-
 [Coverage inventory and remaining review work](reference--coverage)
 
 ## What should be here
